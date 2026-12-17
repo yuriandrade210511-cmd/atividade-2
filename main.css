@@ -1,0 +1,41 @@
+   body{
+margin: 2px;
+padding: 1px;
+   }
+ .paragrafo1{
+    position:static;
+ left: 10px;
+ bottom: 10px;
+ background-color: yellow;
+ padding: 10px;
+ }
+ .paragrafo2{
+
+    padding: 10px;
+    background-color: black;
+    color: white;
+ }
+.paragrafo3{
+    position: relative;
+    left: 10px;
+    bottom: 10px;
+    background-color: brown;
+    padding: 10px;
+}
+.paragrafo4{
+    position: sticky;
+    left: 10PX;
+    top:2px;
+    bottom:-25px;
+    background-color: greenyellow;
+    padding: 20px;
+    border: 2px solid rgb(102, 100, 100);
+    }
+    .paragrafo5{
+        positio: static;
+        left: 10px;
+        bottom: 10px;
+        background-color: blueviolet;
+        padding: 10px;
+    
+    }
